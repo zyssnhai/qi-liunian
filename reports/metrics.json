@@ -1,0 +1,956 @@
+{
+  "recent": {
+    "retrieval": {
+      "anyAt5": {
+        "count": 717,
+        "total": 800,
+        "fraction": 0.89625
+      },
+      "allAt5": {
+        "count": 515,
+        "total": 800,
+        "fraction": 0.64375
+      }
+    },
+    "byStory": {
+      "cinema": {
+        "anyAt5": {
+          "count": 180,
+          "total": 200,
+          "fraction": 0.9
+        },
+        "allAt5": {
+          "count": 124,
+          "total": 200,
+          "fraction": 0.62
+        }
+      },
+      "garden": {
+        "anyAt5": {
+          "count": 172,
+          "total": 200,
+          "fraction": 0.86
+        },
+        "allAt5": {
+          "count": 135,
+          "total": 200,
+          "fraction": 0.675
+        }
+      },
+      "radio": {
+        "anyAt5": {
+          "count": 188,
+          "total": 200,
+          "fraction": 0.94
+        },
+        "allAt5": {
+          "count": 123,
+          "total": 200,
+          "fraction": 0.615
+        }
+      },
+      "sky": {
+        "anyAt5": {
+          "count": 177,
+          "total": 200,
+          "fraction": 0.885
+        },
+        "allAt5": {
+          "count": 133,
+          "total": 200,
+          "fraction": 0.665
+        }
+      }
+    },
+    "multipleSessions": {
+      "anyAt5": {
+        "count": 306,
+        "total": 337,
+        "fraction": 0.9080118694362018
+      },
+      "allAt5": {
+        "count": 104,
+        "total": 337,
+        "fraction": 0.3086053412462908
+      }
+    },
+    "oldEvidence": {
+      "anyAt5": {
+        "count": 129,
+        "total": 191,
+        "fraction": 0.675392670157068
+      },
+      "allAt5": {
+        "count": 0,
+        "total": 191,
+        "fraction": 0
+      }
+    },
+    "change": {
+      "anyAt5": {
+        "count": 199,
+        "total": 203,
+        "fraction": 0.9802955665024631
+      },
+      "allAt5": {
+        "count": 47,
+        "total": 203,
+        "fraction": 0.2315270935960591
+      }
+    },
+    "allDatesAt5": {
+      "count": 42,
+      "total": 44,
+      "fraction": 0.9545454545454546
+    },
+    "abstention": null,
+    "development": {
+      "retrieval": {
+        "anyAt5": {
+          "count": 596,
+          "total": 664,
+          "fraction": 0.8975903614457831
+        },
+        "allAt5": {
+          "count": 431,
+          "total": 664,
+          "fraction": 0.6490963855421686
+        }
+      },
+      "byStory": {
+        "cinema": {
+          "anyAt5": {
+            "count": 148,
+            "total": 166,
+            "fraction": 0.891566265060241
+          },
+          "allAt5": {
+            "count": 105,
+            "total": 166,
+            "fraction": 0.6325301204819277
+          }
+        },
+        "garden": {
+          "anyAt5": {
+            "count": 145,
+            "total": 166,
+            "fraction": 0.8734939759036144
+          },
+          "allAt5": {
+            "count": 114,
+            "total": 166,
+            "fraction": 0.6867469879518072
+          }
+        },
+        "radio": {
+          "anyAt5": {
+            "count": 157,
+            "total": 166,
+            "fraction": 0.9457831325301205
+          },
+          "allAt5": {
+            "count": 100,
+            "total": 166,
+            "fraction": 0.6024096385542169
+          }
+        },
+        "sky": {
+          "anyAt5": {
+            "count": 146,
+            "total": 166,
+            "fraction": 0.8795180722891566
+          },
+          "allAt5": {
+            "count": 112,
+            "total": 166,
+            "fraction": 0.6746987951807228
+          }
+        }
+      },
+      "multipleSessions": {
+        "anyAt5": {
+          "count": 246,
+          "total": 273,
+          "fraction": 0.9010989010989011
+        },
+        "allAt5": {
+          "count": 81,
+          "total": 273,
+          "fraction": 0.2967032967032967
+        }
+      },
+      "oldEvidence": {
+        "anyAt5": {
+          "count": 98,
+          "total": 147,
+          "fraction": 0.6666666666666666
+        },
+        "allAt5": {
+          "count": 0,
+          "total": 147,
+          "fraction": 0
+        }
+      },
+      "change": {
+        "anyAt5": {
+          "count": 162,
+          "total": 166,
+          "fraction": 0.9759036144578314
+        },
+        "allAt5": {
+          "count": 36,
+          "total": 166,
+          "fraction": 0.21686746987951808
+        }
+      },
+      "allDatesAt5": {
+        "count": 38,
+        "total": 40,
+        "fraction": 0.95
+      },
+      "abstention": null
+    },
+    "forward": {
+      "retrieval": {
+        "anyAt5": {
+          "count": 121,
+          "total": 136,
+          "fraction": 0.8897058823529411
+        },
+        "allAt5": {
+          "count": 84,
+          "total": 136,
+          "fraction": 0.6176470588235294
+        }
+      },
+      "byStory": {
+        "cinema": {
+          "anyAt5": {
+            "count": 32,
+            "total": 34,
+            "fraction": 0.9411764705882353
+          },
+          "allAt5": {
+            "count": 19,
+            "total": 34,
+            "fraction": 0.5588235294117647
+          }
+        },
+        "garden": {
+          "anyAt5": {
+            "count": 27,
+            "total": 34,
+            "fraction": 0.7941176470588235
+          },
+          "allAt5": {
+            "count": 21,
+            "total": 34,
+            "fraction": 0.6176470588235294
+          }
+        },
+        "radio": {
+          "anyAt5": {
+            "count": 31,
+            "total": 34,
+            "fraction": 0.9117647058823529
+          },
+          "allAt5": {
+            "count": 23,
+            "total": 34,
+            "fraction": 0.6764705882352942
+          }
+        },
+        "sky": {
+          "anyAt5": {
+            "count": 31,
+            "total": 34,
+            "fraction": 0.9117647058823529
+          },
+          "allAt5": {
+            "count": 21,
+            "total": 34,
+            "fraction": 0.6176470588235294
+          }
+        }
+      },
+      "multipleSessions": {
+        "anyAt5": {
+          "count": 60,
+          "total": 64,
+          "fraction": 0.9375
+        },
+        "allAt5": {
+          "count": 23,
+          "total": 64,
+          "fraction": 0.359375
+        }
+      },
+      "oldEvidence": {
+        "anyAt5": {
+          "count": 31,
+          "total": 44,
+          "fraction": 0.7045454545454546
+        },
+        "allAt5": {
+          "count": 0,
+          "total": 44,
+          "fraction": 0
+        }
+      },
+      "change": {
+        "anyAt5": {
+          "count": 37,
+          "total": 37,
+          "fraction": 1
+        },
+        "allAt5": {
+          "count": 11,
+          "total": 37,
+          "fraction": 0.2972972972972973
+        }
+      },
+      "allDatesAt5": {
+        "count": 4,
+        "total": 4,
+        "fraction": 1
+      },
+      "abstention": null
+    }
+  },
+  "bm25": {
+    "retrieval": {
+      "anyAt5": {
+        "count": 707,
+        "total": 800,
+        "fraction": 0.88375
+      },
+      "allAt5": {
+        "count": 543,
+        "total": 800,
+        "fraction": 0.67875
+      }
+    },
+    "byStory": {
+      "cinema": {
+        "anyAt5": {
+          "count": 181,
+          "total": 200,
+          "fraction": 0.905
+        },
+        "allAt5": {
+          "count": 130,
+          "total": 200,
+          "fraction": 0.65
+        }
+      },
+      "garden": {
+        "anyAt5": {
+          "count": 173,
+          "total": 200,
+          "fraction": 0.865
+        },
+        "allAt5": {
+          "count": 150,
+          "total": 200,
+          "fraction": 0.75
+        }
+      },
+      "radio": {
+        "anyAt5": {
+          "count": 181,
+          "total": 200,
+          "fraction": 0.905
+        },
+        "allAt5": {
+          "count": 127,
+          "total": 200,
+          "fraction": 0.635
+        }
+      },
+      "sky": {
+        "anyAt5": {
+          "count": 172,
+          "total": 200,
+          "fraction": 0.86
+        },
+        "allAt5": {
+          "count": 136,
+          "total": 200,
+          "fraction": 0.68
+        }
+      }
+    },
+    "multipleSessions": {
+      "anyAt5": {
+        "count": 307,
+        "total": 337,
+        "fraction": 0.9109792284866469
+      },
+      "allAt5": {
+        "count": 143,
+        "total": 337,
+        "fraction": 0.42433234421364985
+      }
+    },
+    "oldEvidence": {
+      "anyAt5": {
+        "count": 169,
+        "total": 191,
+        "fraction": 0.8848167539267016
+      },
+      "allAt5": {
+        "count": 83,
+        "total": 191,
+        "fraction": 0.43455497382198954
+      }
+    },
+    "change": {
+      "anyAt5": {
+        "count": 183,
+        "total": 203,
+        "fraction": 0.9014778325123153
+      },
+      "allAt5": {
+        "count": 78,
+        "total": 203,
+        "fraction": 0.3842364532019704
+      }
+    },
+    "allDatesAt5": {
+      "count": 26,
+      "total": 44,
+      "fraction": 0.5909090909090909
+    },
+    "abstention": null,
+    "development": {
+      "retrieval": {
+        "anyAt5": {
+          "count": 587,
+          "total": 664,
+          "fraction": 0.8840361445783133
+        },
+        "allAt5": {
+          "count": 460,
+          "total": 664,
+          "fraction": 0.6927710843373494
+        }
+      },
+      "byStory": {
+        "cinema": {
+          "anyAt5": {
+            "count": 148,
+            "total": 166,
+            "fraction": 0.891566265060241
+          },
+          "allAt5": {
+            "count": 111,
+            "total": 166,
+            "fraction": 0.6686746987951807
+          }
+        },
+        "garden": {
+          "anyAt5": {
+            "count": 145,
+            "total": 166,
+            "fraction": 0.8734939759036144
+          },
+          "allAt5": {
+            "count": 126,
+            "total": 166,
+            "fraction": 0.7590361445783133
+          }
+        },
+        "radio": {
+          "anyAt5": {
+            "count": 150,
+            "total": 166,
+            "fraction": 0.9036144578313253
+          },
+          "allAt5": {
+            "count": 107,
+            "total": 166,
+            "fraction": 0.6445783132530121
+          }
+        },
+        "sky": {
+          "anyAt5": {
+            "count": 144,
+            "total": 166,
+            "fraction": 0.8674698795180723
+          },
+          "allAt5": {
+            "count": 116,
+            "total": 166,
+            "fraction": 0.6987951807228916
+          }
+        }
+      },
+      "multipleSessions": {
+        "anyAt5": {
+          "count": 247,
+          "total": 273,
+          "fraction": 0.9047619047619048
+        },
+        "allAt5": {
+          "count": 120,
+          "total": 273,
+          "fraction": 0.43956043956043955
+        }
+      },
+      "oldEvidence": {
+        "anyAt5": {
+          "count": 128,
+          "total": 147,
+          "fraction": 0.8707482993197279
+        },
+        "allAt5": {
+          "count": 65,
+          "total": 147,
+          "fraction": 0.4421768707482993
+        }
+      },
+      "change": {
+        "anyAt5": {
+          "count": 148,
+          "total": 166,
+          "fraction": 0.891566265060241
+        },
+        "allAt5": {
+          "count": 67,
+          "total": 166,
+          "fraction": 0.4036144578313253
+        }
+      },
+      "allDatesAt5": {
+        "count": 24,
+        "total": 40,
+        "fraction": 0.6
+      },
+      "abstention": null
+    },
+    "forward": {
+      "retrieval": {
+        "anyAt5": {
+          "count": 120,
+          "total": 136,
+          "fraction": 0.8823529411764706
+        },
+        "allAt5": {
+          "count": 83,
+          "total": 136,
+          "fraction": 0.6102941176470589
+        }
+      },
+      "byStory": {
+        "cinema": {
+          "anyAt5": {
+            "count": 33,
+            "total": 34,
+            "fraction": 0.9705882352941176
+          },
+          "allAt5": {
+            "count": 19,
+            "total": 34,
+            "fraction": 0.5588235294117647
+          }
+        },
+        "garden": {
+          "anyAt5": {
+            "count": 28,
+            "total": 34,
+            "fraction": 0.8235294117647058
+          },
+          "allAt5": {
+            "count": 24,
+            "total": 34,
+            "fraction": 0.7058823529411765
+          }
+        },
+        "radio": {
+          "anyAt5": {
+            "count": 31,
+            "total": 34,
+            "fraction": 0.9117647058823529
+          },
+          "allAt5": {
+            "count": 20,
+            "total": 34,
+            "fraction": 0.5882352941176471
+          }
+        },
+        "sky": {
+          "anyAt5": {
+            "count": 28,
+            "total": 34,
+            "fraction": 0.8235294117647058
+          },
+          "allAt5": {
+            "count": 20,
+            "total": 34,
+            "fraction": 0.5882352941176471
+          }
+        }
+      },
+      "multipleSessions": {
+        "anyAt5": {
+          "count": 60,
+          "total": 64,
+          "fraction": 0.9375
+        },
+        "allAt5": {
+          "count": 23,
+          "total": 64,
+          "fraction": 0.359375
+        }
+      },
+      "oldEvidence": {
+        "anyAt5": {
+          "count": 41,
+          "total": 44,
+          "fraction": 0.9318181818181818
+        },
+        "allAt5": {
+          "count": 18,
+          "total": 44,
+          "fraction": 0.4090909090909091
+        }
+      },
+      "change": {
+        "anyAt5": {
+          "count": 35,
+          "total": 37,
+          "fraction": 0.9459459459459459
+        },
+        "allAt5": {
+          "count": 11,
+          "total": 37,
+          "fraction": 0.2972972972972973
+        }
+      },
+      "allDatesAt5": {
+        "count": 2,
+        "total": 4,
+        "fraction": 0.5
+      },
+      "abstention": null
+    }
+  },
+  "whale": {
+    "retrieval": {
+      "anyAt5": {
+        "count": 705,
+        "total": 800,
+        "fraction": 0.88125
+      },
+      "allAt5": {
+        "count": 528,
+        "total": 800,
+        "fraction": 0.66
+      }
+    },
+    "byStory": {
+      "cinema": {
+        "anyAt5": {
+          "count": 180,
+          "total": 200,
+          "fraction": 0.9
+        },
+        "allAt5": {
+          "count": 126,
+          "total": 200,
+          "fraction": 0.63
+        }
+      },
+      "garden": {
+        "anyAt5": {
+          "count": 177,
+          "total": 200,
+          "fraction": 0.885
+        },
+        "allAt5": {
+          "count": 151,
+          "total": 200,
+          "fraction": 0.755
+        }
+      },
+      "radio": {
+        "anyAt5": {
+          "count": 177,
+          "total": 200,
+          "fraction": 0.885
+        },
+        "allAt5": {
+          "count": 122,
+          "total": 200,
+          "fraction": 0.61
+        }
+      },
+      "sky": {
+        "anyAt5": {
+          "count": 171,
+          "total": 200,
+          "fraction": 0.855
+        },
+        "allAt5": {
+          "count": 129,
+          "total": 200,
+          "fraction": 0.645
+        }
+      }
+    },
+    "multipleSessions": {
+      "anyAt5": {
+        "count": 309,
+        "total": 337,
+        "fraction": 0.9169139465875371
+      },
+      "allAt5": {
+        "count": 132,
+        "total": 337,
+        "fraction": 0.3916913946587537
+      }
+    },
+    "oldEvidence": {
+      "anyAt5": {
+        "count": 164,
+        "total": 191,
+        "fraction": 0.8586387434554974
+      },
+      "allAt5": {
+        "count": 70,
+        "total": 191,
+        "fraction": 0.36649214659685864
+      }
+    },
+    "change": {
+      "anyAt5": {
+        "count": 184,
+        "total": 203,
+        "fraction": 0.9064039408866995
+      },
+      "allAt5": {
+        "count": 74,
+        "total": 203,
+        "fraction": 0.3645320197044335
+      }
+    },
+    "allDatesAt5": {
+      "count": 24,
+      "total": 44,
+      "fraction": 0.5454545454545454
+    },
+    "abstention": null,
+    "development": {
+      "retrieval": {
+        "anyAt5": {
+          "count": 585,
+          "total": 664,
+          "fraction": 0.8810240963855421
+        },
+        "allAt5": {
+          "count": 445,
+          "total": 664,
+          "fraction": 0.6701807228915663
+        }
+      },
+      "byStory": {
+        "cinema": {
+          "anyAt5": {
+            "count": 147,
+            "total": 166,
+            "fraction": 0.8855421686746988
+          },
+          "allAt5": {
+            "count": 107,
+            "total": 166,
+            "fraction": 0.6445783132530121
+          }
+        },
+        "garden": {
+          "anyAt5": {
+            "count": 148,
+            "total": 166,
+            "fraction": 0.891566265060241
+          },
+          "allAt5": {
+            "count": 126,
+            "total": 166,
+            "fraction": 0.7590361445783133
+          }
+        },
+        "radio": {
+          "anyAt5": {
+            "count": 147,
+            "total": 166,
+            "fraction": 0.8855421686746988
+          },
+          "allAt5": {
+            "count": 103,
+            "total": 166,
+            "fraction": 0.6204819277108434
+          }
+        },
+        "sky": {
+          "anyAt5": {
+            "count": 143,
+            "total": 166,
+            "fraction": 0.8614457831325302
+          },
+          "allAt5": {
+            "count": 109,
+            "total": 166,
+            "fraction": 0.6566265060240963
+          }
+        }
+      },
+      "multipleSessions": {
+        "anyAt5": {
+          "count": 251,
+          "total": 273,
+          "fraction": 0.9194139194139194
+        },
+        "allAt5": {
+          "count": 111,
+          "total": 273,
+          "fraction": 0.4065934065934066
+        }
+      },
+      "oldEvidence": {
+        "anyAt5": {
+          "count": 124,
+          "total": 147,
+          "fraction": 0.8435374149659864
+        },
+        "allAt5": {
+          "count": 54,
+          "total": 147,
+          "fraction": 0.3673469387755102
+        }
+      },
+      "change": {
+        "anyAt5": {
+          "count": 151,
+          "total": 166,
+          "fraction": 0.9096385542168675
+        },
+        "allAt5": {
+          "count": 64,
+          "total": 166,
+          "fraction": 0.3855421686746988
+        }
+      },
+      "allDatesAt5": {
+        "count": 22,
+        "total": 40,
+        "fraction": 0.55
+      },
+      "abstention": null
+    },
+    "forward": {
+      "retrieval": {
+        "anyAt5": {
+          "count": 120,
+          "total": 136,
+          "fraction": 0.8823529411764706
+        },
+        "allAt5": {
+          "count": 83,
+          "total": 136,
+          "fraction": 0.6102941176470589
+        }
+      },
+      "byStory": {
+        "cinema": {
+          "anyAt5": {
+            "count": 33,
+            "total": 34,
+            "fraction": 0.9705882352941176
+          },
+          "allAt5": {
+            "count": 19,
+            "total": 34,
+            "fraction": 0.5588235294117647
+          }
+        },
+        "garden": {
+          "anyAt5": {
+            "count": 29,
+            "total": 34,
+            "fraction": 0.8529411764705882
+          },
+          "allAt5": {
+            "count": 25,
+            "total": 34,
+            "fraction": 0.7352941176470589
+          }
+        },
+        "radio": {
+          "anyAt5": {
+            "count": 30,
+            "total": 34,
+            "fraction": 0.8823529411764706
+          },
+          "allAt5": {
+            "count": 19,
+            "total": 34,
+            "fraction": 0.5588235294117647
+          }
+        },
+        "sky": {
+          "anyAt5": {
+            "count": 28,
+            "total": 34,
+            "fraction": 0.8235294117647058
+          },
+          "allAt5": {
+            "count": 20,
+            "total": 34,
+            "fraction": 0.5882352941176471
+          }
+        }
+      },
+      "multipleSessions": {
+        "anyAt5": {
+          "count": 58,
+          "total": 64,
+          "fraction": 0.90625
+        },
+        "allAt5": {
+          "count": 21,
+          "total": 64,
+          "fraction": 0.328125
+        }
+      },
+      "oldEvidence": {
+        "anyAt5": {
+          "count": 40,
+          "total": 44,
+          "fraction": 0.9090909090909091
+        },
+        "allAt5": {
+          "count": 16,
+          "total": 44,
+          "fraction": 0.36363636363636365
+        }
+      },
+      "change": {
+        "anyAt5": {
+          "count": 33,
+          "total": 37,
+          "fraction": 0.8918918918918919
+        },
+        "allAt5": {
+          "count": 10,
+          "total": 37,
+          "fraction": 0.2702702702702703
+        }
+      },
+      "allDatesAt5": {
+        "count": 2,
+        "total": 4,
+        "fraction": 0.5
+      },
+      "abstention": null
+    }
+  }
+}

@@ -5,6 +5,12 @@ import {Script} from 'node:vm'
 const root = process.argv[2] || '.'
 const load = file => readFileSync(join(root,'data',file+'.jsonl'),'utf8').trim().split(/\r?\n/).map(x=>JSON.parse(x))
 const sessions = load('sessions'), questions = load('questions')
+const methods=['recent','bm25','whale'].map(n=>{
+  const rows=readFileSync(join(root,'reports',n+'.jsonl'),'utf8').trim().split(/\r?\n/).map(x=>JSON.parse(x))
+  const predictions=new Map(rows.map(row=>[row.id,row.ranked]))
+  if(rows.length!==questions.length || predictions.size!==questions.length)throw Error('Missing ranking')
+  return predictions
+})
 const key = new Map(load('key').map(x=>[x.id,x]))
 const books = Object.entries({garden:'屋顶四季',sky:'望远镜以外',cinema:'银幕以南',radio:'潮声来信'}).map(([world,title])=>{
   const ss = sessions.filter(x=>x.world===world).sort((a,b)=>Date.parse(a.turns[0].at)-Date.parse(b.turns[0].at))
@@ -20,7 +26,9 @@ const books = Object.entries({garden:'屋顶四季',sky:'望远镜以外',cinema
       const {answer,type,evidence} = key.get(id)
       const refs = evidence.map(ref=>turns.findIndex(t=>t.id===ref))
       if(end<0 || refs.some(r=>r<0 || r>end)) throw Error('Check cutoff or evidence for '+id)
-      return {id,end,answer,unknown:type==='unknown',refs}
+      const rankings=methods.map(predictions=>predictions.get(id).map(s=>ss.findIndex(x=>x.id===s)))
+      if(rankings.some(list=>new Set(list).size!==list.length||list.length>5||list.some(r=>r<0||10*r+9>end))) throw Error('Bad ranking')
+      return {id,end,answer,unknown:type==='unknown',refs,rankings}
     }).sort((a,b)=>a.end-b.end)
     if(cuts.some((c,i)=>i && c.end===cuts[i-1].end)) throw Error('Repeated cutoff for '+prompt)
     return {prompt,cuts}
@@ -135,6 +143,23 @@ function viewer(books) {
         $('r'+r).scrollIntoView({block:'center'})
       }
     }
+    const details=add(panel,'details','')
+    add(details,'summary','看三种方法各自找到了哪几场')
+    const needed=new Set(refs.map(i=>Math.floor(i/10)))
+    add(details,'small',needed.size?'按名次排列，带 ✓ 的是标注的证据场。点击日期可回看。':'本题缺证据。返回对话不代表系统已经作答或拒答。')
+    series[n].cuts[k].rankings.forEach((list,i)=>{
+      const hit=list.filter(x=>needed.has(x)).length
+      add(details,'b',['最近五场','汉字 BM25','Whale 排序函数'][i]+(needed.size?'　命中 '+hit+' / '+needed.size+' 场':''))
+      if(!list.length)add(details,'span','没有返回会话')
+      for(const idx of list){
+        const b=add(details,'button',(needed.has(idx)?'✓ ':'')+date(turns[idx*10]).slice(0,10),needed.has(idx)?'hit':'')
+        b.onclick=()=>{
+          $('find').value=''
+          search(idx*10)
+          $('log').scrollIntoView({block:'nearest'})
+        }
+      }
+    })
   }
   $('session').onchange=()=>open($('session').selectedIndex)
   $('find').oninput=()=>search()
@@ -147,7 +172,19 @@ function viewer(books) {
   $('last').onclick=()=>open($('session').options.length-1)
   $('earlier').onclick=()=>open(index-1)
   $('later').onclick=()=>open(index+1)
-  story(0)
+  function jump(id) {
+    const w=books.findIndex(b=>b.series.some(q=>q.cuts.some(c=>c.id===id)))
+    if(w<0){$('msg').textContent='没找到这个编号';return false}
+    $('msg').textContent=''
+    $('filter').value='all'
+    story(w)
+    question(series.findIndex(q=>q.cuts.some(c=>c.id===id)))
+    cut(series[n].cuts.findIndex(c=>c.id===id))
+    $('number').value=''
+    return true
+  }
+  $('jump').onsubmit=e=>{e.preventDefault();jump($('number').value.trim())}
+  if(!jump(location.hash.slice(1))){$('msg').textContent='';story(0)}
 }
 const main = '('+viewer.toString()+')('+JSON.stringify(books).replaceAll('<','\\u003c')+')'
 new Script(main)
@@ -199,6 +236,11 @@ select,input{font:14px system-ui,sans-serif;background:#fbf8f0;color:var(--ink);
 #log{height:clamp(310px,52vh,570px)}button:disabled{opacity:.38;cursor:default}
 #answer button{max-width:100%;overflow-wrap:anywhere}
 @media(max-width:500px){#session{max-width:100%}section+section .selectors{flex-direction:column}#show{font-size:15px}section{min-width:0}}
+#jump{display:flex;gap:6px;align-items:center;margin-top:12px;flex-wrap:wrap}
+#number{flex:1;min-width:120px}#jump button,details button{border:1px solid var(--line);font-size:14px}
+details{font-size:14px;margin:14px 0}details button{font-size:13px;margin:3px 5px 3px 0;padding:4px 7px}
+details b{display:block;margin:8px 0 4px}.hit{background:#dfeee2}
+summary{cursor:pointer;color:var(--ink);font-weight:bold}
 </style>
 <header><div><h1>栖 · 流年</h1>2025 — 2034　换一个日子，再答同一个问题。</div>
 <svg viewBox="0 0 360 110" aria-hidden="true">
@@ -214,7 +256,8 @@ select,input{font:14px system-ui,sans-serif;background:#fbf8f0;color:var(--ink);
 提问时刻　<small id="qid"></small>
 <div id="dates" role="group" aria-label="截止日期"></div>
 <button id="show" aria-controls="answer"></button>
-<div id="answer" aria-live="polite"></div></section>
+<div id="answer" aria-live="polite"></div>
+<form id="jump"><input id="number" aria-label="题号" placeholder="输入题号，直接跳转" autocomplete="off"><button>查题</button><small id="msg" role="status"></small></form></section>
 <section><div class="bar"><span id="until" aria-live="polite"></span><div><button id="first">最早</button> <button id="last">最近</button></div></div>
 <div class="selectors"><input id="find" type="search" aria-label="搜索此前对话" placeholder="搜名字、原话或年份"><select aria-label="跳到某场" id="session"></select></div><div class="bar"><span id="matches"></span><div><button id="earlier">上一场</button> <button id="later">下一场</button></div></div><div id="log" role="region" aria-label="截至所选日期的对话" tabindex="0"></div></section></main>
 <footer>四篇虚构故事 · 十年试读　／　揭晓后可点引文回到原话。所有内容都在本页，可离线阅读。<br>数据 · <a href="https://github.com/zyssnhai/qi-liunian">zyssnhai</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>　代码 · MIT</footer>

@@ -1,0 +1,192 @@
+题号	提问日	相隔整天	问题	所需会话	最近五场漏掉	BM25漏掉	Whale漏掉	两种检索集齐情况
+q-f1c0c0aa9164	2034-12-29	3646	从最初想在镇上开影院到第十年，沈舟最想做的事先后有哪些变化？	cinema-s01 cinema-s18 cinema-s250	cinema-s01 cinema-s18	cinema-s18 cinema-s250	cinema-s18 cinema-s250	都没齐
+q-1d37e6d42087	2034-09-28	3498	为什么听贝壳听到的声音不能当成当年念旧信的声音？	radio-s05 radio-s06 radio-s23 radio-s24 radio-s92	radio-s05 radio-s06 radio-s23 radio-s24 radio-s92	radio-s05 radio-s06 radio-s23 radio-s24	radio-s05 radio-s06 radio-s23 radio-s24 radio-s92	都没齐
+q-150065a85225	2034-09-27	3413	小满最早带汽笛的录音和这次带风声的录音，能用的场合有何不同？	sky-s13 sky-s17 sky-s243	sky-s13 sky-s17	sky-s17	sky-s17	都没齐
+q-3d5c3d307fff	2034-12-29	3386	沈舟想写进十年册的纸片盘，当初是谁带到哪一场的？	cinema-s20 cinema-s27 cinema-s249	cinema-s20 cinema-s27			都齐
+q-82215d68139d	2034-03-05	3332	关于墨点豆的花色，谁最早猜粉色，谁后来用白纸核过？	garden-s02 garden-s10	garden-s02 garden-s10			都齐
+q-6540ce76fc56	2034-01-02	3287	第一年元旦夜约在哪里，周屿说要带什么热饮？	sky-s01	sky-s01	sky-s01	sky-s01	都没齐
+q-a573603e4cdb	2034-12-31	3286	相约去旧校舍要带的两个杯子，在第一个年底是怎样形容的？	sky-s25 sky-s250	sky-s25			都齐
+q-dcd8b7b6a12b	2034-02-06	3286	从这次桌上问题往前推，夏岚最初把哪件旧事算早了一年？	sky-s04 sky-s228	sky-s04	sky-s04	sky-s04	都没齐
+q-7724b556b259	2033-12-29	3225	书题里的两次预告分别把九三年的来信排在哪天几点？	radio-s05 radio-s48 radio-s224	radio-s05 radio-s48			都齐
+q-8a6b8d47be02	2033-12-30	3224	燕尾最早办成的第一场露天电影在哪儿，放的是哪部片子？	cinema-s05 cinema-s08 cinema-s09	cinema-s05 cinema-s08 cinema-s09	cinema-s05 cinema-s08 cinema-s09	cinema-s08 cinema-s09	都没齐
+q-3a0d77b80f2a	2034-07-18	3222	石远当年允许官网用《等水涨》的哪部分，哪部分明确不让放？	radio-s20	radio-s20	radio-s20	radio-s20	都没齐
+q-6574fb703e84	2034-10-06	3218	原书那件书套上的豆花当年是谁绣的？	garden-s25	garden-s25			都齐
+q-c7f93a91ed02	2034-03-26	3199	展签写陈芒亲眼见冰雹折藤，和事发时消息哪里不符，后来怎么改？	garden-s13 garden-s231	garden-s13			都齐
+q-1f4525649370	2034-04-07	3154	安蕙当年向站里问过什么，林禾这次是凭脸认出的她吗？	radio-s18 radio-s231	radio-s18	radio-s18	radio-s18	都没齐
+q-d686f5c4a59c	2034-06-29	3154	原书最后一页那段真正的黄线当初配的是什么画？	garden-s23	garden-s23			都齐
+q-a18fd15238b3	2034-05-08	3130	最早曾发生什么事让方老师要求暂停网上的天气？	radio-s22	radio-s22			都齐
+q-1b338fcdea9a	2034-02-11	3099	许闻对父亲试开门那天按云的次数记忆有何出入，最后采信哪次？	radio-s18 radio-s228	radio-s18	radio-s228	radio-s228	都没齐
+q-4402a07294e1	2033-11-08	3091	南枝当初给旧信展签划的界限和这次写书的要求相比，有什么相同，又补了什么？	radio-s11 radio-s222	radio-s11	radio-s222	radio-s11 radio-s222	都没齐
+q-93b3db001695	2033-08-18	2902	最早接触北边片厂那回，唐梨为什么提到留不下一声完整船笛？	cinema-s19 cinema-s20	cinema-s19 cinema-s20	cinema-s19	cinema-s19	都没齐
+q-1f037a4000a9	2033-06-23	2818	合唱班里石远拖长的那个字，早年谁亲自澄清了它和灯的关系？	radio-s21 radio-s212	radio-s21		radio-s21	仅BM25齐
+q-eb348c992ca1	2032-11-01	2774	归还的旧镇纸当年打算用来解决什么麻烦？	radio-s07 radio-s196	radio-s07	radio-s07	radio-s07	都没齐
+q-6d511b7ac363	2034-07-07	2772	水塔在两个版本的星图上各用什么表示，这次展出的瓷珠来自原板吗？	sky-s48 sky-s81 sky-s238	sky-s48 sky-s81	sky-s48	sky-s48	都没齐
+q-a65fdd5f1060	2034-12-08	2680	七年前周屿没看到灯塔亮的原因是什么，这回呢？	sky-s66 sky-s247 sky-s248	sky-s66			都齐
+q-473c85aa692b	2033-06-21	2652	刚设种架和这回水浸之后，领种人还种的义务有变化吗？	garden-s31 garden-s212	garden-s31			都齐
+q-c95f6945a4f0	2034-04-19	2640	陆苇从起初只能看老机器，到旧食堂重放老片时具体做了什么？	cinema-s52 cinema-s68 cinema-s230 cinema-s233	cinema-s52 cinema-s68	cinema-s68	cinema-s68 cinema-s233	都没齐
+q-ce48182abce6	2033-06-02	2630	目录封面上船头碗的图案，当初沈舟为什么选它？	cinema-s31 cinema-s50 cinema-s211	cinema-s31 cinema-s50	cinema-s31	cinema-s31 cinema-s50	都没齐
+q-ae6064f4f544	2031-12-28	2549	从最初借糖厂到现在想借沿河工坊，用地方的目的怎么变了？	cinema-s01 cinema-s05 cinema-s175	cinema-s01 cinema-s05	cinema-s01 cinema-s05	cinema-s01 cinema-s05	都没齐
+q-874be3336e87	2034-07-04	2525	这次录音里提到的地图，当初沈舟因为什么冤枉了陆苇？	cinema-s65 cinema-s66 cinema-s67 cinema-s238	cinema-s65 cinema-s66 cinema-s67	cinema-s67	cinema-s67	都没齐
+q-077e31070c8d	2033-07-15	2514	从桥湾现场教唱到现在谈合唱上网，冯家姐妹的意见有什么不同？	cinema-s42 cinema-s213 cinema-s214	cinema-s42	cinema-s214	cinema-s214	都没齐
+q-367e9e8eda57	2033-11-20	2499	书稿里许父那条补网的线索，最初在他家的磁带上对应哪一部分，哪段没写进书？	radio-s52 radio-s53 radio-s223	radio-s52 radio-s53	radio-s223	radio-s223	都没齐
+q-00102f4cae4d	2032-04-23	2488	石远说作曲按官网署名，他当初为何让歌的署名从阿石改成本名？	radio-s14 radio-s20 radio-s183	radio-s14 radio-s20			都齐
+q-4832d4bc592c	2032-04-23	2488	馆方把谁误写成作曲者，真正自己确认过词曲归属的是谁？	radio-s14 radio-s183	radio-s14	radio-s14	radio-s14	都没齐
+q-003003911492	2032-07-07	2425	林禾想在安静的木块上加细槽，南枝那五秒里实际有什么？	radio-s24 radio-s187	radio-s24		radio-s187	仅BM25齐
+q-54b3d7f7d34d	2032-07-07	2425	给《回到渡口》加上能摸的木块后，跟最初相比，允许听录音的地点变了吗？	radio-s24 radio-s188	radio-s24			都齐
+q-d092d1c0b389	2033-05-06	2416	唐梨想拿来对照柳汊照片的船票，背面写了什么？	cinema-s44 cinema-s209	cinema-s44			都齐
+q-f0884a263afd	2031-09-02	2376	两个小满都找到了，当年录制簿上签名念信的究竟是哪一个？	radio-s05 radio-s167	radio-s05	radio-s167	radio-s167	都没齐
+q-d4ea74570369	2031-07-20	2360	当年记着绿豆冰棍的那次赌约，方启是押对了哪件事？	garden-s03 garden-s15	garden-s03 garden-s15			都齐
+q-de2dc06fa7f3	2032-12-09	2356	许父以前录方言肯用什么名义，现在愿意给按钮录说明吗？	radio-s40 radio-s199	radio-s40	radio-s40	radio-s40	都没齐
+q-0a414d31287a	2031-11-06	2258	唐穗早年给种子纸袋想出过什么新折法？	garden-s18 garden-s86	garden-s18 garden-s86	garden-s18 garden-s86	garden-s18 garden-s86	都没齐
+q-2b5a3ea6dbbf	2033-09-09	2244	方叔最早准印那幅带吊车的窗景时给的限制是什么？	garden-s65	garden-s65			都齐
+q-9d6b739beaf1	2031-12-05	2210	当年《回到渡口》结尾的声音跟南枝这回给自己的信配的声音各是什么？	radio-s24 radio-s174	radio-s24			都齐
+q-85b4a5f8eab1	2030-11-24	2122	方启刚开始在屋顶值班时选的哪一班？	garden-s03	garden-s03	garden-s03	garden-s03	都没齐
+q-da43a1826a07	2034-03-06	2102	从原卷停映到筹备旧食堂这场，沈舟怎么安排老机器和正片？	cinema-s86 cinema-s230	cinema-s86		cinema-s86	仅BM25齐
+q-c37405e13935	2033-05-19	2041	戏班看上的《开饭》最早录的原本是什么，跟徒弟的《小火》有什么不同？	radio-s70 radio-s208	radio-s70	radio-s70	radio-s70	都没齐
+q-9263b0c26a63	2031-03-10	2037	最早判断九三年八月十三日晚换了节目的凭据和这次新发现的互相吻合吗？	radio-s17 radio-s154 radio-s155	radio-s17	radio-s154	radio-s154	都没齐
+q-1f8018b5f3ad	2032-10-10	2027	从学校拍片时到这次补录，哪两只钟分别是怎么出场的？	cinema-s56 cinema-s60 cinema-s193 cinema-s195	cinema-s56 cinema-s60	cinema-s56 cinema-s60 cinema-s193	cinema-s56 cinema-s60 cinema-s193	都没齐
+q-e9c22200aa09	2033-08-04	1973	河运社先前对老片上网的答复和这次有什么区别？	cinema-s80 cinema-s213 cinema-s215	cinema-s80	cinema-s80	cinema-s80 cinema-s215	都没齐
+q-81bbc91348b8	2032-04-09	1934	石远最初给祖孙那版录音定的用途是什么，这次为什么没选它去参展？	radio-s50 radio-s181 radio-s182	radio-s50	radio-s50 radio-s181 radio-s182	radio-s50 radio-s181 radio-s182	都没齐
+q-e2e0415ce005	2034-02-24	1916	方启对修机器自述和改牌子自述，允许的听众有何区别？	garden-s99 garden-s229	garden-s99	garden-s99	garden-s99	都没齐
+q-b31de403bda3	2033-08-23	1902	夏岚曾怎样限制松湾语音路标的使用，今年对声音夜导览又同意了什么？	sky-s87 sky-s99 sky-s205 sky-s214 sky-s216	sky-s87 sky-s99 sky-s205	sky-s99 sky-s205 sky-s214	sky-s99 sky-s205 sky-s214	都没齐
+q-1f7ee2e743e5	2030-03-17	1900	从最初拿到钥匙到现在，夏岚用什么进旧校舍屋顶？	sky-s01 sky-s129 sky-s130	sky-s01	sky-s129	sky-s129	都没齐
+q-973722f7a401	2033-03-04	1825	那句容易读岔的雨停浇当年最后改成了什么？	garden-s81	garden-s81			都齐
+q-02a490f059b3	2030-07-18	1822	拍子最早是怎么写进字幕的，这回讲述版又怎么安排？	cinema-s16 cinema-s139	cinema-s16	cinema-s16	cinema-s16	都没齐
+q-83a8b93a351a	2030-07-31	1809	妹妹在船上捋的黄线，原本和书里画的什么有关？	garden-s17 garden-s23 garden-s139 garden-s140	garden-s17 garden-s23	garden-s17	garden-s17	都没齐
+q-f65d83fb6466	2032-06-13	1805	陈芒早先舍不得翻拍《两岸一畦》和现在不愿整本印，理由有何不同？	garden-s64 garden-s186	garden-s64			都齐
+q-fe3c1de34f08	2030-07-29	1779	两岸换画本的习惯刚定下来时，姐妹俩约在一周的哪天哪里碰头？	garden-s19	garden-s19			都齐
+q-11be8779a9b4	2030-02-09	1766	机务以前猜旧歌前的响声是什么，后来确认的敲杯子又是为了什么？	radio-s08 radio-s127 radio-s128	radio-s08	radio-s08	radio-s08 radio-s127	都没齐
+q-b01de62b2643	2030-05-05	1748	最初是什么让唐梨决定完整保留停唱的六秒？	cinema-s16	cinema-s16			都齐
+q-a03fa5adde54	2030-07-12	1737	那位公交阿姨五年前的手记怎样影响了书名，这回她收到什么？	sky-s22 sky-s137 sky-s139	sky-s22	sky-s139	sky-s139	都没齐
+q-f2304565da47	2031-04-01	1734	许阿姨原本给豆花片划的放映范围，现在为谁开了什么例外？	cinema-s38 cinema-s157	cinema-s38	cinema-s38 cinema-s157	cinema-s38 cinema-s157	都没齐
+q-42af4eed37cf	2030-05-03	1727	挂出问题时，除了原先答应的排期，南枝又同意附什么，能解释哪天的情况？	radio-s17 radio-s133 radio-s134	radio-s17	radio-s17 radio-s133	radio-s17 radio-s133 radio-s134	都没齐
+q-fc072a0b063f	2031-03-09	1709	多年前那个把学校画远的孩子如今把学校放在什么地方？	sky-s38 sky-s155	sky-s38			都齐
+q-0edb45dc700f	2031-04-28	1657	小报排的补播日期和顾桥交班簿写的改期相差多少天？	radio-s48 radio-s158	radio-s48	radio-s48	radio-s48	都没齐
+q-85850d908d74	2034-11-28	1638	杜琴说上回跟着唱了两句，指的是哪次老渡口放映？	cinema-s136 cinema-s142 cinema-s248	cinema-s136 cinema-s142	cinema-s136	cinema-s136 cinema-s142	都没齐
+q-c6a2143ad632	2031-09-11	1636	上游补伞摊那时和现在，方启对跟父亲做伞的想法有何不同？	garden-s57 garden-s167	garden-s57	garden-s57 garden-s167	garden-s57 garden-s167	都没齐
+q-47861a7499cf	2032-03-06	1630	陆苇刚开始学穿片时，沈舟规定了哪些限制？	cinema-s68	cinema-s68	cinema-s68	cinema-s68	都没齐
+q-5708adc73cd0	2032-12-27	1596	许闻念说明时沿用了哪个旧称呼，那个按钮当年为何更换，现在该怎么说？	radio-s92 radio-s200	radio-s92	radio-s92 radio-s200	radio-s92 radio-s200	都没齐
+q-2dc3ea9609a2	2030-06-09	1585	周屿提到的那本样书，当初是谁表示舍不得送给馆里？	sky-s28 sky-s137	sky-s28	sky-s137	sky-s137	都没齐
+q-32e4c2ddf197	2031-11-08	1568	林禾几年前还想靠追查确定什么，如今为什么决定取下征集？	radio-s64 radio-s172	radio-s64		radio-s64 radio-s172	仅BM25齐
+q-868e99a523cf	2032-03-05	1526	对比上次受聘在松湾的工作，这回多留一阵想做什么？	sky-s75 sky-s181	sky-s75			都齐
+q-5e6dce2a3a98	2030-11-06	1518	当年桥湾唱错的词，沈舟先前如何解释，这回又怎么澄清？	cinema-s43 cinema-s146 cinema-s147	cinema-s43	cinema-s147	cinema-s147	都没齐
+q-cbda38dc171c	2029-08-01	1492	石远以前给老歌打拍子和这次出谜分别用什么，这次为什么换了？	radio-s14 radio-s115	radio-s14		radio-s115	仅BM25齐
+q-e6ae75c3ff60	2031-05-22	1461	小淼在台上掏出闹钟是为了应付什么状况？	cinema-s60	cinema-s60			都齐
+q-e47ae52223e5	2031-11-01	1422	沈舟父亲对唐梨听磨刀声的态度和几年前相比有什么变化？	cinema-s74 cinema-s171	cinema-s74	cinema-s74	cinema-s74	都没齐
+q-12329ac34745	2029-06-22	1421	绿点当年何时归还周屿，今年为什么没有直接借给周葵？	sky-s18 sky-s112	sky-s18	sky-s18	sky-s18	都没齐
+q-ef76d2f2a825	2029-06-23	1420	最早留种课和现在学校拍修书，两次陈芒能接受的拍摄条件各是什么？	garden-s16 garden-s113	garden-s16			都齐
+q-213bd7c3e9a2	2032-01-07	1407	本来留了谁代领绿格里的信，这回谁去取，为什么？	sky-s80 sky-s176	sky-s80	sky-s176	sky-s176	都没齐
+q-3dc22371d61c	2031-12-31	1401	以前去松湾时，夏岚给周屿的代领权限是否包括开信？	sky-s80	sky-s80		sky-s80	仅BM25齐
+q-b3a323d8a958	2031-12-31	1401	同样是交托给周屿，两封信各要他做什么？	sky-s80 sky-s162	sky-s80 sky-s162	sky-s80 sky-s162	sky-s80 sky-s162	都没齐
+q-524d33c538de	2029-04-02	1335	水站的初步打算和早年老邮局的小影院构想有什么不同？	cinema-s17 cinema-s108	cinema-s17	cinema-s108		仅Whale齐
+q-c9eaa5bfd59a	2029-05-18	1320	早年北边片厂发来录用信后，唐梨最终选了怎样的工作方向？	cinema-s21 cinema-s22	cinema-s21 cinema-s22			都齐
+q-2019e9b6ae86	2033-06-27	1287	2029年给孩子看过的那一页，2031年声音夜能借吗，今年又怎样到书屋？	sky-s124 sky-s166 sky-s167 sky-s210 sky-s212	sky-s124 sky-s166 sky-s167	sky-s166 sky-s167 sky-s210 sky-s212	sky-s166 sky-s167 sky-s210 sky-s212	都没齐
+q-65216c1e881e	2032-03-13	1246	海星当年亲笔写的是哪句话，这次林禾把哪个字抄错了？	radio-s97 radio-s180	radio-s97	radio-s97	radio-s97	都没齐
+q-6f69f7322f63	2029-11-23	1244	林母当初录潮水词时允许怎么播，现在做邮差还愿意被录吗？	radio-s40 radio-s123	radio-s40	radio-s40	radio-s40	都没齐
+q-c01fd5a6f1c3	2034-11-02	1230	黄信原来托付给谁，现在容器和交还日期有何改变？	sky-s162 sky-s245 sky-s246	sky-s162	sky-s245 sky-s246	sky-s245	都没齐
+q-7506c302dbec	2029-11-23	1202	林母现在还记得的那次被人学口音，当时她自己说最不愿意的是什么？	radio-s44 radio-s123	radio-s44			都齐
+q-c808dab57cea	2029-12-31	1194	从2026年十月想重回夜场到今天，夏岚对站在队伍前面是什么态度？	sky-s43 sky-s125	sky-s43			都齐
+q-2844a0848db7	2028-07-15	1175	陈芒当初跟谁学修旧书，为此把哪天的班让给谁？	garden-s09	garden-s09			都齐
+q-1a01cd0346ec	2031-04-26	1152	当年在松湾放进柜子的信为什么今年还不能拆？	sky-s80 sky-s158	sky-s80	sky-s80	sky-s80	都没齐
+q-01d46042da93	2028-04-22	1147	最初是谁打听到糖厂后院能借，他和仓管是什么关系？	cinema-s05	cinema-s05			都齐
+q-b26cc6394834	2030-12-21	1146	许闻明年的头一张单子，旧收音机最左边本来应该放谁的什么录音？	radio-s71 radio-s150	radio-s71			都齐
+q-f39c00e3ed28	2032-12-31	1124	对比当年画鱼页与这次桥画的许可，分别谁能看到？	sky-s123 sky-s200	sky-s123	sky-s123 sky-s200	sky-s123	都没齐
+q-eacb6111d9de	2032-10-11	1120	当年在路簿里隔了几天贴叶子，为什么？	sky-s118	sky-s118			都齐
+q-0f02151323ac	2031-06-20	1118	饼干盒从配音到讲座到这回，先后派了哪些用场？	sky-s86 sky-s146 sky-s162	sky-s86 sky-s146	sky-s146	sky-s146	都没齐
+q-8b3038447a43	2030-11-24	1116	当初是谁要求松湾的板子不要刻她的名字？	sky-s72	sky-s72	sky-s72	sky-s72	都没齐
+q-12a8616aade3	2030-02-24	1115	许闻在墙上找的天气稿跟哪段家里的录音有关？	radio-s53 radio-s54 radio-s129	radio-s53 radio-s54	radio-s53 radio-s54	radio-s53 radio-s54	都没齐
+q-0aece6af0979	2028-05-27	1114	小满早先录的口述图里，什么声音让她想起岸边？	sky-s12 sky-s13	sky-s12 sky-s13			都齐
+q-ff0465363ad3	2029-12-18	1109	松湾那张图上做水塔的材质和本地原板有何不同？	sky-s48 sky-s49 sky-s81	sky-s48 sky-s49 sky-s81	sky-s49 sky-s81	sky-s49 sky-s81	都没齐
+q-fbe68b31253b	2031-01-06	1106	岛上修修的第一单怎么结账，点的东西跟海芋以前请客的哪样吃食一样？	radio-s75 radio-s151	radio-s75	radio-s75	radio-s75	都没齐
+q-23e0ac79f63b	2031-02-09	1101	陈芒过去给育苗录音划的播放范围，这次因方启想听汽笛而放宽了吗？	garden-s78 garden-s153	garden-s78	garden-s78	garden-s78	都没齐
+q-cd71bcd8c9a7	2030-05-13	1077	上次借原棋盘给松湾，夏岚后来同意多借到什么时候？	sky-s62	sky-s62	sky-s62	sky-s62	都没齐
+q-4c843c6ad830	2032-03-18	1070	早先方启在唐家豆子品种牌上写过哪句过头的话？	garden-s108	garden-s108			都齐
+q-b43862524b39	2028-03-11	1067	当初许闻想剪掉天气开头的吸气，林禾为什么要留？	radio-s08	radio-s08			都齐
+q-47e1de897d90	2032-10-05	1055	从翻到初冬那封信到看过包裹单，陈芒对追查旧本的意愿怎样变了？	garden-s122 garden-s193 garden-s194	garden-s122	garden-s194	garden-s194	都没齐
+q-996ac3731d81	2027-12-26	1055	最初修复机器时掉渣的东西和这次叫停老片的毛病分别出在哪儿？	cinema-s03 cinema-s75	cinema-s03	cinema-s03	cinema-s03	都没齐
+q-faae4ef0d3d3	2028-07-23	1055	早先画公交车和月亮的孩子自己说过为何提前走吗？	sky-s20	sky-s20			都齐
+q-3f764ff9e2fc	2028-07-01	1027	北边片厂这次和最早那回分别邀唐梨干什么？	cinema-s19 cinema-s88	cinema-s19			都齐
+q-0ca583ab3ddd	2032-04-09	1022	周屿以前掉水里的那架镜子怎么标的？	sky-s112	sky-s112			都齐
+q-abf2e1cdbfa4	2030-09-29	1008	为什么老机器还留着，却不再拿老电影原卷巡放？	cinema-s75 cinema-s86	cinema-s75 cinema-s86	cinema-s75	cinema-s75	都没齐
+q-35d1a7ed5bff	2028-05-27	1001	唐穗是第一次留种课上提议折纸船的人吗？	garden-s18 garden-s85 garden-s86	garden-s18		garden-s85 garden-s86	仅BM25齐
+q-9c880de1a5e8	2029-08-24	994	周葵摸到的扣子原本来自哪里，缝在图上指什么？	sky-s48 sky-s49 sky-s116	sky-s48 sky-s49	sky-s49	sky-s49	都没齐
+q-5c8803586840	2030-04-04	985	南枝对查播出日期从三年前到现在放宽了什么，还限制什么？	radio-s64 radio-s132	radio-s64	radio-s64	radio-s64	都没齐
+q-5f1fbd8e67e9	2028-01-29	979	陈芒在第一次留种课前怕什么，这次愿意接受哪种记录？	garden-s11 garden-s77	garden-s11	garden-s77	garden-s77	都没齐
+q-a0cb46d8421b	2030-08-31	978	许父准备亲自敲偏的那一下，头一回听作业时他指出五下里偏了几下？	radio-s75 radio-s142	radio-s75	radio-s142	radio-s142	都没齐
+q-450dbdf423e2	2028-08-19	972	南枝担心船钮引起的误会，哪位最早的听众就有过，重开后换成了什么？	radio-s25 radio-s92 radio-s93	radio-s25	radio-s25 radio-s93	radio-s25 radio-s92 radio-s93	都没齐
+q-49011b1a9c26	2034-09-19	971	方启从西岭回来时和接下陈芒的班后，轮到的周三各有哪些？	garden-s177 garden-s244	garden-s177	garden-s244	garden-s244	都没齐
+q-8bab8b414d15	2027-09-05	959	蓝榆录浪的那个防波堤，林禾头一年想家时怀念的是修堤前还是修堤后？	radio-s02 radio-s67	radio-s02			都齐
+q-27c0c8254346	2028-11-06	931	最初在闲教室教方位时为何要改成一起朝窗户？	sky-s33	sky-s33			都齐
+q-05e2f184d846	2027-12-09	928	小满当初对旧口述图音频和这次对复刻的要求各是什么？	sky-s13 sky-s17 sky-s72	sky-s13 sky-s17	sky-s13	sky-s13 sky-s72	都没齐
+q-685484447584	2031-05-04	907	方启当初同意谁听自己修机器的自述，唐穗为作业来要时又怎么答？	garden-s98 garden-s99 garden-s159	garden-s98 garden-s99	garden-s98	garden-s98	都没齐
+q-3fb5cf50caaf	2027-07-26	899	梁叔在2025年初那次修双筒镜和今年换眼罩时分别做了什么？	sky-s04 sky-s14 sky-s65	sky-s04 sky-s14			都齐
+q-b6e996d4b4db	2028-03-22	892	姚伯当初从谁手里接的备用钥匙，后来为什么交回？	garden-s21 garden-s82	garden-s21			都齐
+q-5c36766ddbb1	2029-03-04	882	丙那四颗老种子当初为什么能放出来领？	garden-s44	garden-s44	garden-s44	garden-s44	都没齐
+q-051fbf1f6b18	2030-10-25	881	饼干盒在原录音里和这次讲座上分别怎么用？	sky-s86 sky-s146	sky-s86	sky-s146	sky-s146	都没齐
+q-58a25048968b	2029-07-07	865	周葵当年没能一起去松湾，周屿说是什么原因？	sky-s54 sky-s55	sky-s54 sky-s55	sky-s54 sky-s55	sky-s54 sky-s55	都没齐
+q-c45897052e06	2029-07-07	865	周葵这次托谁问观星的日子？	sky-s54 sky-s113	sky-s54	sky-s54	sky-s54	都没齐
+q-5c45e2e2a336	2030-08-31	805	许闻以前怎么处理声音馆想收藏作业的请求，现在周年展又怎么决定？	radio-s88 radio-s141 radio-s142	radio-s88	radio-s88 radio-s142	radio-s142	都没齐
+q-de0d5450e991	2029-05-19	804	早先陈芒在家种过同荚种子长出的两株豆，结果花色一样吗？	garden-s56 garden-s61	garden-s56 garden-s61	garden-s56 garden-s61	garden-s56 garden-s61	都没齐
+q-1984baae782c	2028-05-26	790	听筒在候船室时为什么只占一只耳朵，这次许闻又想让观众想到什么？	radio-s31 radio-s86	radio-s31	radio-s86	radio-s86	都没齐
+q-a94a66eab721	2031-10-05	789	从重画构思到鞋店买下的成品，桥上的人物最后换成了什么？	cinema-s117 cinema-s164 cinema-s169	cinema-s117 cinema-s164	cinema-s117	cinema-s117	都没齐
+q-b98cb15a732a	2027-08-26	786	梁师傅记得顶场带子开头是什么响动，石远说自己实际敲的是什么，能认成同一段吗？	radio-s14 radio-s66	radio-s14	radio-s14	radio-s14	都没齐
+q-ab0a69a644ff	2027-05-21	761	邱师傅和老伴最初坐头排的两把藤椅，后来在老渡口留给了谁？	cinema-s09 cinema-s23	cinema-s09 cinema-s23			都齐
+q-af86e19e26c4	2032-12-19	756	杜琴曾答应给其他村拍搭架示范时，给自己出镜和出声划了什么界限？	cinema-s148 cinema-s149	cinema-s148 cinema-s149	cinema-s149	cinema-s149	都没齐
+q-767162cfa249	2027-02-27	741	蓝雨桶从最早的说法到查到单据，归属怎么变清楚了？	garden-s04 garden-s55	garden-s04			都齐
+q-eb52658dd613	2027-02-21	734	最早方启说雨桶是借的，依据是什么？	garden-s04 garden-s54	garden-s04			都齐
+q-0056f90d8c8f	2027-07-22	730	在桥湾听片之前，舅舅看石阶画面曾遇到什么字幕问题？	cinema-s16	cinema-s16			都齐
+q-3c73eb944499	2029-07-23	718	陆苇早期画场地图，为什么把回家路线画得更远？	cinema-s65	cinema-s65			都齐
+q-8ed9141cda9a	2026-12-21	716	燕尾铁箱上的燕子是谁画的，后来谁先提议用燕尾当队名？	cinema-s01 cinema-s04	cinema-s01 cinema-s04			都齐
+q-a498dde10880	2027-11-01	715	船钮最早给谁的什么作品用，添了海芋的录音后船钮改了用途吗？	radio-s24 radio-s71	radio-s24	radio-s24	radio-s24	都没齐
+q-49e26282f4c4	2031-07-20	712	陆苇愿意把片里搬椅子的人物画卖给鞋店做店招吗？	cinema-s117 cinema-s163 cinema-s164	cinema-s117	cinema-s117	cinema-s117	都没齐
+q-3fe7240326c7	2027-06-12	711	讲歌那天大家学着敲勺，石远在旧带上用什么打拍子？	radio-s14 radio-s61	radio-s14	radio-s61	radio-s61	都没齐
+q-10a9825fa36d	2028-02-12	702	方老师对候船室和学校图书室放旧天气的态度有什么区别？	radio-s30 radio-s79	radio-s30			都齐
+q-7aa0d5bee1af	2028-01-29	702	南枝这次不愿把新作带去学校，上一回对岸候船室借用时她允许带过去吗？	radio-s29 radio-s78	radio-s29	radio-s29	radio-s29	都没齐
+q-660689380e17	2030-10-27	700	许闻当年签了多久的对岸工作，结束后选了哪间屋做什么？	radio-s99 radio-s143 radio-s145 radio-s146	radio-s99	radio-s143 radio-s145 radio-s146	radio-s143 radio-s145 radio-s146	都没齐
+q-86804aea0f83	2032-07-24	685	种盒最初搬进书报亭时谁管亭里的盒子，谁补种？	garden-s143	garden-s143			都齐
+q-98c8a18641a6	2033-07-21	671	夏岚讲洗杯子的那次，提到的是谁的动作？	sky-s168	sky-s168			都齐
+q-7745e6b0503e	2028-08-04	665	许阿姨把竹筒托给唐梨之前，曾让侄子如何取得能发出去的声音？	cinema-s45 cinema-s46	cinema-s45 cinema-s46			都齐
+q-15597db02e66	2027-11-11	657	陆苇这次选来署名的桨，在柳汊来信那幅画里有什么特别之处？	cinema-s27 cinema-s31 cinema-s72	cinema-s27 cinema-s31	cinema-s72	cinema-s72	都没齐
+q-2158cb8de452	2026-12-04	653	当年画在小图上的水塔如今打算用什么代表？	sky-s05 sky-s48	sky-s05	sky-s48	sky-s48	都没齐
+q-1738a9cf5205	2033-03-28	646	饼干盒盖上的日期是为了提醒什么？	sky-s162	sky-s162			都齐
+q-b622122662db	2028-04-28	642	方叔说当初收音机是方启修的，和方启当年的说法合得上吗？	garden-s39 garden-s84	garden-s39	garden-s84	garden-s84	都没齐
+q-569fe245b3f3	2031-09-05	641	同一页鱼图，周屿对学校展示和这次声音夜借用分别怎么答？	sky-s123 sky-s166 sky-s167	sky-s123		sky-s123 sky-s167	仅BM25齐
+q-6dde66537d96	2034-11-04	623	林禾从去年试休一周到这次谈明年的周末，想交出什么，又愿意继续负责什么？	radio-s204 radio-s205 radio-s239 radio-s247	radio-s204 radio-s205 radio-s239	radio-s204 radio-s205 radio-s239	radio-s204 radio-s205 radio-s239	都没齐
+q-35acc0b0678f	2028-11-25	611	去声音馆学修复的初衷是谁的，林禾母亲起先以为谁要去？	radio-s56	radio-s56			都齐
+q-ed18a4908b51	2028-05-19	603	从铁箱里的票到卖茶人的回忆再到拍摄登记，各指向哪条船？	cinema-s44 cinema-s70 cinema-s85	cinema-s44 cinema-s70		cinema-s44	仅BM25齐
+q-4b75739513c1	2027-05-28	599	石远写在修表单上却没唱的那段，之前给谁看，这次讲歌愿意亮出来吗？	radio-s21 radio-s60	radio-s21			都齐
+q-94e418113018	2027-05-28	599	许闻猜石远要讲的那对同音字，头一次校字幕时哪个字才是歌词？	radio-s21 radio-s60	radio-s21			都齐
+q-031ea711d19e	2027-01-26	596	在陆苇想学放映以前，沈舟最初在阅览厅外给他看过什么？	cinema-s13 cinema-s20 cinema-s27	cinema-s13 cinema-s20 cinema-s27	cinema-s27	cinema-s27	都没齐
+q-09bf57fa8a89	2028-12-24	593	许闻上课时和签下对岸工作后，对周日值班分别怎么安排？	radio-s59 radio-s99 radio-s100	radio-s59	radio-s59 radio-s100	radio-s59 radio-s100	都没齐
+q-19d55eebc9fe	2026-10-14	592	九三年八月十三日那次为什么没按原预告播《渡口来信》？	radio-s05 radio-s17	radio-s05 radio-s17			都齐
+q-7f7ecb9e1709	2027-04-18	581	陈禾搬到对岸时，遇上雾大停船姐妹俩打算怎样接着画？	garden-s19	garden-s19			都齐
+q-72628380c6e6	2033-04-09	576	方启以前为什么不接电器行的工作，如今肯按什么方式接？	garden-s167 garden-s206	garden-s167			都齐
+q-0387e3d225bd	2028-09-21	537	杜青在上游茶摊最初只肯什么时候分种？	garden-s58	garden-s58			都齐
+q-3861fa65fb74	2026-10-03	537	当初为什么把登记桌留在楼下？	sky-s10 sky-s11	sky-s10 sky-s11	sky-s10	sky-s10	都没齐
+q-c42cbc4e017b	2031-12-12	529	水站退租后，沈舟曾把器材临时放在哪里？	cinema-s138	cinema-s138	cinema-s138	cinema-s138	都没齐
+q-4733d62917df	2028-04-07	509	方启父亲上次当众教的是什么手艺？	garden-s47 garden-s48	garden-s47 garden-s48	garden-s47 garden-s48	garden-s48	都没齐
+q-5b7b45331aec	2029-06-04	492	夏岚当年为什么只让周屿寄自己署名的手记去松湾？	sky-s78 sky-s79	sky-s78 sky-s79		sky-s78 sky-s79	仅BM25齐
+q-41f784d5c76d	2029-10-29	471	陈芒对修画册的把握和刚试开店时比有什么变化？	garden-s90 garden-s121	garden-s90	garden-s90 garden-s121	garden-s121	都没齐
+q-02479b6d8d21	2031-08-01	466	对比上次没翻到邀请和这次伞展，周屿进门的情况有什么不同？	sky-s133 sky-s134 sky-s164 sky-s165	sky-s133 sky-s134	sky-s134 sky-s165	sky-s134 sky-s164 sky-s165	都没齐
+q-1219b23a3bb7	2031-12-20	464	回岛一年后，许闻自己怎么看当初没跟声音馆续约？	radio-s143 radio-s175	radio-s143	radio-s143	radio-s143 radio-s175	都没齐
+q-18e930bd7e6d	2028-03-08	459	原板和松湾那块各用什么让人摸到水塔？	sky-s48 sky-s49 sky-s81	sky-s48 sky-s49	sky-s48 sky-s49	sky-s48 sky-s49	都没齐
+q-23dc99bc7ea9	2026-11-11	458	八月十三日和二十日这两次排期，能确认的播出结果有什么区别？	radio-s17 radio-s48	radio-s17			都齐
+q-49ec82f53756	2031-12-28	458	方启刚去西岭时接的活是什么？	garden-s144	garden-s144			都齐
+q-cec1da7b7c34	2026-12-22	458	石远孙女头回来站里时和今年录年礼时，学歌进展如何？	radio-s20 radio-s50	radio-s20			都齐
+q-1f69ecd42a99	2026-11-03	454	沈舟去年放弃租铺面后选了哪条路，今年想靠什么贴补路费？	cinema-s17 cinema-s18 cinema-s47	cinema-s17 cinema-s18	cinema-s18	cinema-s18	都没齐
+q-f086cab55615	2032-06-27	453	杜琴在自己讲课前，第一次独立放完燕尾的豆花片时唐梨在做什么？	cinema-s157 cinema-s158	cinema-s157 cinema-s158		cinema-s158	仅BM25齐
+q-1646627e0c7a	2026-09-09	442	沈舟唱错的收灯，冯家姐妹先前说是哪儿的唱法？	cinema-s14 cinema-s43	cinema-s14		cinema-s43	仅BM25齐
+q-a36884abdbef	2029-12-29	442	地图上那幅钟楼画旁边，海星亲自写的那句说明是什么？	radio-s97	radio-s97		radio-s97	仅BM25齐
+q-f8a5cfb8858c	2029-12-06	440	最早陈芒为什么没答应常年在车站茶店放种盒？	garden-s95	garden-s95			都齐
+q-8d405c20ccaf	2031-05-25	416	南枝去年放宽过的公开征集，现在对查船上的磁带又划了什么范围？	radio-s132 radio-s160	radio-s132		radio-s132	仅BM25齐
+q-dea49f25a493	2026-08-12	414	冯家姐妹最初答应的公开放映范围是哪里？	cinema-s14	cinema-s14			都齐
+q-e6b9d10dea89	2026-05-03	411	从最初做字幕到柳汊之后，报站那句的行数和位置分别怎么调过？	cinema-s06 cinema-s07 cinema-s31 cinema-s34	cinema-s06 cinema-s07			都齐
+q-4566125699cd	2029-11-09	403	海星画钟楼时，旧航线图把白芦埠标在岛上还是对岸？	radio-s96	radio-s96			都齐
+q-5ff7d2b88ede	2027-10-02	400	冯家姐妹对桥湾索取拷贝和这次自己取片各是什么态度？	cinema-s42 cinema-s69	cinema-s42	cinema-s69	cinema-s69	都没齐
+q-bd4e3ec8e015	2026-12-26	397	对比去年底和今年底，陈芒两次对来年固定班的打算有何不同？	garden-s24 garden-s50	garden-s24			都齐
+q-8d1ac1c7586f	2026-06-07	393	从丙开的第一朵花到后代已开的花，观察到的颜色有哪些变化？	garden-s10 garden-s36	garden-s10			都齐
+q-08b3045f9dee	2027-11-20	384	去年试板时为何放弃缺口标北，今年画说明又怎样处理这件事？	sky-s46 sky-s47 sky-s73	sky-s46 sky-s47	sky-s46	sky-s46	都没齐
+q-aa4b886f2330	2030-12-27	372	从去年底到现在，沈舟给固定放映场所和进村放映排的先后怎么变了？	cinema-s125 cinema-s150	cinema-s125	cinema-s125 cinema-s150	cinema-s125 cinema-s150	都没齐
+q-039813be7fc3	2026-10-17	371	屋顶备用钥匙去年十月交给了谁？	garden-s21	garden-s21			都齐
+q-0aa6af87cc92	2027-12-27	366	陈芒从上年末计划的固定班到这次复开安排，频率怎么变了？	garden-s50 garden-s75	garden-s50	garden-s75	garden-s75	都没齐
+q-0fc8babe44b7	2026-12-31	365	从上一次元旦到这次年底约定，茶由谁煮，口味准备怎么变？	sky-s25 sky-s26 sky-s50	sky-s25 sky-s26	sky-s25 sky-s26 sky-s50	sky-s25 sky-s26 sky-s50	都没齐
