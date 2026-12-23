@@ -29,14 +29,29 @@ export function score(rows, {requests,keys,changes}=validate()) {
     anyAt5:rate(group,id=>byId.get(id).any),
     allAt5:rate(group,id=>byId.get(id).all)
   })
-  return {
-    retrieval:metrics(known),
-    byStory:Object.fromEntries([...new Set(known.map(id=>requests.get(id).world))].sort()
-      .map(w=>[w,metrics(known.filter(id=>requests.get(id).world===w))])),
-    allDatesAt5:rate(changes,group=>group.every(id=>byId.get(id).all)),
-    abstention:classify ? {
-      correct:rate(unknown,id=>byId.get(id).abstain),
-      mistaken:rate(known,id=>byId.get(id).abstain)
-    } : null
+  function lag(id) {
+    const r=requests.get(id)
+    const sessions=r.sessions.filter(s=>keys.get(id).required.has(s.id))
+    return Date.parse(r.asOf)-Math.min(...sessions.flatMap(s=>s.turns.filter(t=>keys.get(id).evidence.includes(t.id))
+      .map(t=>Date.parse(t.at))))
   }
+  const later=id=>requests.get(id).asOf.slice(0,4)>='2033'
+  const byStory=group=>Object.fromEntries([...new Set(group.map(id=>requests.get(id).world))].sort()
+    .map(w=>[w,metrics(group.filter(id=>requests.get(id).world===w))]))
+  const part=(which)=>{
+    const group=known.filter(which)
+    const unanswered=unknown.filter(which)
+    const dates=changes.filter(ids=>ids.every(which))
+    return {retrieval:metrics(group),byStory:byStory(group),
+      multipleSessions:metrics(group.filter(id=>keys.get(id).required.size>1)),
+      oldEvidence:metrics(group.filter(id=>lag(id)>=365*86400000)),
+      change:metrics(group.filter(id=>keys.get(id).type==='change')),
+      allDatesAt5:rate(dates,series=>series.every(id=>byId.get(id).all)),
+      abstention:classify ? {
+        correct:rate(unanswered,id=>byId.get(id).abstain),
+        mistaken:rate(group,id=>byId.get(id).abstain)
+      } : null
+    }
+  }
+  return {...part(()=>true),development:part(id=>!later(id)),forward:part(later)}
 }
