@@ -14,6 +14,22 @@
 
 [![试读页，切换五月和八月，对照当时的原话](preview.png)](https://github.com/zyssnhai/qi-liunian/archive/refs/heads/main.zip)
 
+## 新增小卷 · 旧信重读
+
+贺芽记得，午场散场时老范的座位是空的。五天后她收到信，才知道他一直站在门帘后面。
+
+**散场那天，贺芽以为他来了吗？到今天，我们知道他来了吗？**
+
+[读这两封信，试试其他十对故事](changes/README.md)。11 对共 22 题，每对只改一处。9 对要改答案，2 对要保留原来的判断。题面可独立导出，判断与引文分别计分。小卷和十年卷各自复验，十年卷的材料、题号与计分均沿用 v1.0.0。
+
+```sh
+node changes/run.mjs check
+node changes/run.mjs input r-121f
+node changes/run.mjs input r-c429
+```
+
+*Qi · Passing Years* is a Chinese memory benchmark with 1,000 sessions across ten fictional years. [Reading the letters again](changes/README.md) adds 11 standalone pairs about corrections, dates and independent evidence. Use Node.js 20+ to export inputs and score answers offline.
+
 ## 从五月的一个决定，读到十年后的心愿
 
 下载并解压，直接用浏览器打开 `demo.html`，无需安装或联网。先试试左边的两个提问日期，再揭开答案，点引文就能回到当时的对话。切到全部题目，或者输入题号，能读到整卷。
@@ -64,3 +80,10 @@ node tools/run.mjs score predictions.jsonl
 - 代码和配套文档采用 [MIT](LICENSE)。
 
 感谢 [whale-memory](https://github.com/firefly1office/whale-memory) 提出这道开放问题。愿记忆既容得下后来的改变，也留得住当年说那句话的人。
+
+## 栖的其他项目
+
+- [栖-自传体记忆系统](https://github.com/zyssnhai/qi-autobiographical-memory)　当时的原话、后来的修订和今天仍可采用的依据。
+- [栖 · 重新学会](https://github.com/zyssnhai/qi-relearning)　换了工具，旧经验什么时候反而让人学慢了？
+- [栖 · 五弦之间](https://github.com/zyssnhai/qi-five-strings)　声音迟到一拍，换一个进程还能从这里续弹吗？
+- [栖 · 两本日程](https://github.com/zyssnhai/qi-daybook)　两本日程都写着八点，那是同一次改期吗？
